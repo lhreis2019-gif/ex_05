@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montadora de Carros</title>
+</head>
+<body>
+    <h2>Montadora de Carros</h2>
+    <form>
+        <p>Digite O valor carro: <input type="text" id="idInValorCarro"> </p>
+    </form>
+    <h3>Escolhas os itens para seu carro:</h3>
+    <input type="checkbox" id="idInAr" value="3000"> Ar condicionado <br>
+    <input type="checkbox" id="idInPintura" value="1500"> Pintura Metálica <br>
+    <input type="checkbox" id="idInVidro" value="2000"> Vidro Elétrico <br>
+    <input type="checkbox" id="idInDirecao" value="2500"> Direção Hidráulica <br>
+    <br>
+    <button type="button" id="btnCalculo" onclick="calcularPreco()">Calcular Preço</button>
+
+        <h2>Resultado: </h2>
+        <p id="idOnResultado"></p>
+        <script src="ex02.js"></script>
+</body>
+</html>
